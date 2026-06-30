@@ -23,6 +23,12 @@ public class MusicApiController {
         this.getMusicUseCase = getMusicUseCase;
     }
 
+    /*
+    * Endpoint pega do repositorio de musicas um som com mesmo musicId que esta sendo passado
+    *
+    * Resultados: 200 (OK) retornando o body da musica encontrada (id, title, duration)
+    *
+    * */
     @GetMapping("/musics/{musicId}")
     public MusicResponse getMusic(@PathVariable Long musicId) {
         return getMusicUseCase.execute(musicId);

@@ -5,7 +5,7 @@ public record MusicResponse(
         String title,
         Integer duration
 ) {
-    // Builder manual para o record
+
     public static MusicResponseBuilder builder() {
         return new MusicResponseBuilder();
     }

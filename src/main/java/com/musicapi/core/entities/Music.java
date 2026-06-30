@@ -1,8 +1,6 @@
 package com.musicapi.core.entities;
 
 import jakarta.persistence.*;
-import java.util.HashSet;
-import java.util.Set;
 
 @Entity
 @Table(name = "musics")
@@ -22,5 +20,17 @@ public class Music {
     public Music(String title, Integer duration) {
         this.title = title;
         this.duration = duration;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public Integer getDuration() {
+        return duration;
     }
 }
